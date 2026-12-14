@@ -1,0 +1,36 @@
+# SHA256SUMS —— 本清单不列自身。
+#
+# 下列文件按字节校验，用法：sha256sum -c SHA256SUMS
+#
+# 有意排除（会被打进 zip，但字节不保证跨平台/跨运行稳定）：
+#   - ACCEPTANCE.md                由 verify 输出派生，其中的计数读数会随文件数变化
+#   - SHA256SUMS                   校验和清单不列自身，否则 sha256sum -c 恒有 1 条 FAILED
+#   - docs/escalation_rules.xlsx   xlsx 是 zip 容器，条目带本地时间与平台字段，重跑字节就变
+#   - docs/verify_ubuntu.log       运行快照，随重新运行而变
+#   - docs/verify_win.log          运行快照，随重新运行而变
+#
+22b94834106b6cf2f710834eba28ed20871b16768101032a281d055636199b55  DATA_PROVENANCE.md
+d9fc6430fdd0d3cd8b758959c85b72b47e75f0350f486f86a755b0cf5c20405c  README.md
+3a7f94922ddaac5a0e5f2993423f18663e8934cdaab72792bb628c281f2aaa72  data/sop.json
+2c8e381aa22f055e324b477723dc112d44cf45300b01549ac9a6291382a32afc  docs/exception_handling.csv
+8b45ab129fb52ec71df342e88458c0f3737d51dd434e40f2d6dd6a05e59dedc9  docs/followup_cadence.csv
+e0648978736f35aee62b54ba2eb6c08933ed0616eac65e08e1decacd4e8e92db  docs/scripts_3320.md
+0a3e792f4549bb04db4dbf54bf80d81c0dfc2a1ce00760821964429e263b485f  docs/sop_3320.html
+c36d2d9fea607da1ba4faa5a3c40d8b3ba0f1ec1d7e5d6e507285637ed495d37  docs/sop_3320.md
+5755764079ae0c519adb0b47fe83d9f58c0e68d44a3cf49da8f28276c3c99cb1  docs/verify_inject.log
+6081bf4e36e74be2d5e546fd3edf21263d054a4f49b92fa6bdbabeb6995b9936  docs/verify_mutate.log
+8b3a64f61cc1e88524d287e13f8aea18dcedaeb3900228b61545e8c71cc05d6b  pkg/__init__.py
+a8199fbe068adf237c41e975da646cae9becff6993387ab98df3040b2e1221d7  pkg/paths.py
+896b6abecbd609597c9fdbb0e8c409bae1f71097ab70c8bb605aec361a9d9e63  pkg/render.py
+efcce6f55356a0fdaf6f9631b9d9a9a92fd1caba8ddce5809b8a77bb998cc3ba  pytest.ini
+f5f3c311e31b6830b4b5b7154db9eeaeb4ee4d46a3d9d3a273b9ec920bcfb106  spec.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  tests/__init__.py
+42f402d0b48b11af50071d1c30b89888cca5f42a9be081fa21db2e196abb6fe2  tests/test_sop.py
+ea534807eaba6e5cb715f99ace6989c19cc38c7f168a8952489358299da12d62  tools/__init__.py
+74e5ed1e19bd25c3784b3344fd8b17ec5af9889008c15d36621c48e0d1117a8c  tools/build_docs.py
+93f677636dc5ceee1ac177a9a9f668823a99ac0ecfd623e735f94679e0127664  tools/gen.py
+df682c193725f0b32903fba40bdb5d41abe35c31fc96b3430881c61735e1f55b  tools/gen_logs.py
+4947256ab8f6c040574655e1f5e826c1823162f3c57c0904ba10485bf3010238  tools/inject.py
+e689648451814b19382f98997ef01feab81882a9cdc8484e3958069a755b1bed  tools/make_zip.py
+f05c03ec10f8303691a6fd0f6b2c9d2574d6674d926f494e657fb996c3252e8d  tools/mutate.py
+88c5b0c49e21ecfcc4ded1218b5255138262433cb24fe035e5879da22486cfbc  tools/verify.py

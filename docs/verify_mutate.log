@@ -1,0 +1,19 @@
+# 变异测试运行记录（由 tools/mutate.py 直接写出，纯 LF）
+# 每条 CAUGHT = 故意改坏后验收正确地变红了，这是它应该有的样子；
+# 要看的是 MISSED（该红没红）与 INVALID（变异没生效）。
+#
+[CAUGHT] M01 第 14 天节点的 day 改成 15（节奏覆盖不全）
+[CAUGHT] M02 E1 删掉「不得口头承诺」这条禁止事项
+[CAUGHT] M03 E2 触发条件里删掉「以首次报备为准」
+[CAUGHT] M04 第 3 天节点的第 4 条动作改成空串（动作数不变但内容缺失）
+[CAUGHT] M05 折扣档位从 4 级减到 3 级（删掉总经理）
+[CAUGHT] M06 公海条件从 3 条减到 2 条
+[CAUGHT] M07 话术只留 2 条（删掉 S3）
+[CAUGHT] M08 跟进节奏表 CSV 少了「第 14 天」那一行
+[CAUGHT] M09 E2 的争议裁定步骤改成不裁决（去掉「裁定」关键字）
+[CAUGHT] M10 Markdown 不再写「不得跳级」
+[CAUGHT] M11 话术 S2 的天数改成 14（与节点 7 不符）
+
+CAUGHT 11 / MISSED 0 / INVALID 0 / TOTAL 11
+MUTATION 抓到 11 / 漏检 0 / 失效 0 / 共 11
+交付树只读校验：通过（前后 sha256 相同 ca373ef4fe47c812）
